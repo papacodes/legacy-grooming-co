@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legacy Grooming Co.</title>
+<meta name="description" content="Legacy Grooming Co. Barbershop, academy and lifestyle brand founded by Khotso Mohlala. Precision. Confidence. Legacy.">
+<meta property="og:title" content="Legacy Grooming Co.">
+<meta property="og:description" content="Precision. Confidence. Legacy. Barbershop, academy and lifestyle.">
+<meta property="og:image" content="assets/crest.webp">
+<meta name="theme-color" content="#0b0a08">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0a08; --ink-2:#14120e; --ink-3:#1d1a14; --line:rgba(201,163,90,.22);
+  --gold:#c9a35a; --gold-hi:#e8cc8c; --gold-lo:#8a6d36;
+  --bone:#efe8da; --muted:#a39b8b;
+  --display:"Cinzel",Georgia,serif; --accent:"Cormorant Garamond",Georgia,serif; --body:"Inter",system-ui,sans-serif;
+  --wrap:1180px; --gut:clamp(16px,4vw,40px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--bone);font:400 16px/1.65 var(--body);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{font:600 11px/1 var(--body);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:.04em;line-height:1.12}
+h2{font-size:clamp(30px,4.4vw,52px);margin:14px 0 22px}
+em.serif{font:italic 500 1.08em var(--accent);letter-spacing:0;color:var(--gold-hi)}
+section{padding:clamp(72px,11vw,140px) 0;position:relative}
+.rule{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold-lo))}
+.rule::after{transform:scaleX(-1)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;font:600 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;border:1px solid var(--gold);color:var(--ink);background:linear-gradient(180deg,var(--gold-hi),var(--gold));cursor:pointer;transition:transform .2s,box-shadow .2s,filter .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 30px -10px rgba(201,163,90,.6)}
+.btn:focus-visible,.svc-book:focus-visible,a:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--gold-hi)}
+.btn.ghost:hover{background:rgba(201,163,90,.08)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(11,10,8,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 14px/1 var(--display);letter-spacing:.14em}
+.brand img{width:34px;height:auto}
+.nav ul{display:flex;gap:30px;list-style:none}
+.nav ul a{font:500 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--muted);transition:color .2s}
+.nav ul a:hover{color:var(--gold-hi)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:11px}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:110px 0 70px;background:
+  radial-gradient(60% 50% at 50% 38%,rgba(201,163,90,.13),transparent 70%),
+  radial-gradient(120% 80% at 50% 120%,#000,transparent 60%),var(--ink)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-inner{position:relative;z-index:1}
+.crest{width:min(330px,68vw);margin:0 auto -6px;filter:drop-shadow(0 20px 50px rgba(0,0,0,.7));animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{font-size:clamp(34px,6.6vw,78px);letter-spacing:.06em;animation:rise 1.2s .15s cubic-bezier(.2,.7,.2,1) both}
+.hero .co{font:500 clamp(13px,1.6vw,17px)/1 var(--display);letter-spacing:.5em;color:var(--gold);margin:12px auto 0;max-width:420px;animation:rise 1.2s .25s both}
+.hero .tag{font:italic 500 clamp(20px,2.6vw,28px)/1.3 var(--accent);color:var(--bone);margin:26px 0 8px;animation:rise 1.2s .35s both}
+.hero .pillars{font:600 11px/1 var(--body);letter-spacing:.34em;color:var(--muted);text-transform:uppercase;animation:rise 1.2s .45s both}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:40px;animation:rise 1.2s .55s both}
+.hero .proof{display:inline-block;margin-top:26px;font:500 12px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-decoration:none;animation:rise 1.2s .65s both}
+.hero .proof:hover{color:var(--bone)}
+.hero .proof .stars{color:var(--gold-hi);letter-spacing:.1em;margin-right:4px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* story */
+.story{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:start}
+.story-photo{position:sticky;top:100px}
+.story-photo figure{position:relative;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line)}
+.story-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.05)}
+.story-photo figcaption{margin-top:14px;font-size:13px;color:var(--muted)}
+.route{display:flex;align-items:center;gap:12px;margin:0 0 30px;font:600 11px/1.4 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);flex-wrap:wrap}
+.route span.dash{flex:0 0 36px;height:1px;background:var(--gold-lo)}
+.story p{color:#d6cfc0;margin-bottom:18px;max-width:60ch}
+.story p.lead{font:italic 500 clamp(22px,2.4vw,28px)/1.4 var(--accent);color:var(--bone);margin-bottom:26px}
+.pull{margin:36px 0;padding:26px 0 26px 26px;border-left:2px solid var(--gold);font:500 clamp(20px,2.2vw,25px)/1.35 var(--display);letter-spacing:.02em;color:var(--gold-hi)}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}.story-photo{position:relative;top:0}.story-photo figure{aspect-ratio:4/3}}
+
+/* services */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.svc-head p{max-width:44ch;color:var(--muted)}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:1fr auto auto;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:clamp(19px,2vw,24px);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.svc h3 small{font:500 12px/1 var(--body);letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.svc p{color:var(--muted);font-size:15px;margin-top:6px}
+.svc .price{font:500 20px/1 var(--display);color:var(--gold-hi);white-space:nowrap}
+.svc .price small{font:500 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.svc .price.tbc{font:500 12px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right}
+.svc-book{font:600 11px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-hi);text-decoration:none;padding:14px 18px;border:1px solid var(--line);white-space:nowrap;transition:border-color .2s,background .2s}
+.svc-book:hover{border-color:var(--gold);background:rgba(201,163,90,.08)}
+.svc-book[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.book-note{margin-top:26px;font-size:13px;color:var(--muted);display:flex;gap:10px;align-items:center}
+.book-note svg{flex:none;color:var(--gold)}
+@media (max-width:640px){.svc{grid-template-columns:1fr auto;row-gap:14px}.svc .svc-book{grid-column:1/-1;text-align:center}}
+
+/* gallery */
+.gallery{background:var(--ink-2);border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.grid figure{position:relative;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);background:var(--ink-3)}
+.grid figure:nth-child(even){transform:translateY(36px)}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.grid figure:hover img{transform:scale(1.04)}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.8));font:600 10px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-hi)}
+@media (max-width:860px){.grid{gap:8px}.grid figure:nth-child(even){transform:translateY(18px)}.grid figcaption{padding:28px 8px 10px;font-size:8px;letter-spacing:.16em}}
+.ig-row{margin-top:80px;text-align:center}
+
+/* pillars */
+.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-top:44px}
+.pillar{padding:40px 32px;border-right:1px solid var(--line)}
+.pillar:last-child{border-right:0}
+.pillar .num{font:500 13px/1 var(--display);color:var(--gold);letter-spacing:.2em}
+.pillar h3{font-size:24px;margin:18px 0 12px}
+.pillar p{color:var(--muted);font-size:15px}
+.pillar .status{display:inline-block;margin-top:20px;font:600 10px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:8px 10px}
+@media (max-width:860px){.pillar-grid{grid-template-columns:1fr}.pillar{border-right:0;border-bottom:1px solid var(--line)}.pillar:last-child{border-bottom:0}}
+
+/* impact */
+.impact{background:radial-gradient(70% 60% at 50% 0%,rgba(201,163,90,.1),transparent 70%),var(--ink)}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);margin:50px 0 70px}
+.vm h3{font-size:14px;letter-spacing:.3em;color:var(--gold);margin-bottom:16px}
+.vm p{font:italic 500 clamp(20px,2.2vw,26px)/1.4 var(--accent);color:var(--bone)}
+.aims{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.aims li{background:var(--ink);padding:26px 24px;font-size:15px;color:#d6cfc0;display:flex;gap:14px}
+.aims li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;transform:rotate(45deg);background:var(--gold)}
+.closing{max-width:780px;margin:80px auto 0;text-align:center;font:500 clamp(22px,3vw,36px)/1.3 var(--display);letter-spacing:.02em}
+@media (max-width:860px){.vm{grid-template-columns:1fr}.aims{grid-template-columns:1fr}}
+
+/* visit */
+.visit{background:var(--ink-2);border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:12px 30px;margin-top:10px}
+.visit dt{color:var(--muted)}
+.visit dd{text-align:right;font-variant-numeric:tabular-nums}
+.contact-list{list-style:none;margin-top:26px;display:grid;gap:12px}
+.contact-list a{text-decoration:none;display:flex;gap:12px;align-items:center;color:var(--bone)}
+.contact-list a:hover{color:var(--gold-hi)}
+.contact-list svg{color:var(--gold);flex:none}
+.card{border:1px solid var(--line);padding:clamp(26px,4vw,44px);background:var(--ink)}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--muted);margin-bottom:24px}
+.pending{color:var(--muted);font-size:14px;font-style:italic}
+@media (max-width:860px){.visit-grid{grid-template-columns:1fr}}
+
+footer{padding:50px 0 110px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:13px}
+footer img{width:60px;margin:0 auto 16px;opacity:.9}
+
+/* mobile book bar */
+.bookbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(11,10,8,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+.bookbar.show{transform:none}
+.bookbar .btn{width:100%}
+@media (min-width:861px){.bookbar{display:none}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/crest-sm.webp" alt="" width="34" height="38"><span class="gold">LEGACY</span></a>
+    <ul>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#academy">Academy</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn" href="#services" data-book>Book</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-inner wrap">
+    <img class="crest" src="assets/crest.webp" alt="Legacy Grooming Co. crest" width="330" height="373">
+    <h1 class="gold">LEGACY GROOMING</h1>
+    <div class="co rule">CO.</div>
+    <p class="tag">Precision. Confidence. Legacy.</p>
+    <p class="pillars">Barbershop &nbsp;·&nbsp; Academy &nbsp;·&nbsp; Lifestyle</p>
+    <div class="cta">
+      <a class="btn" href="#services" data-book>Book a cut</a>
+      <a class="btn ghost" href="#story">Our story</a>
+    </div>
+    <a class="proof" id="proof" hidden></a>
+  </div>
+</header>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="story-photo reveal">
+      <figure><img src="assets/cut-curl-taper.webp" alt="Curl top with a clean taper and line-up" loading="lazy" width="1050" height="1400"></figure>
+      <!-- TODO: swap for a portrait of Khotso at work once he sends one -->
+      <figcaption>From the chair at Legacy Grooming Co.</figcaption>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Our founder's story</p>
+      <h2>Changing the <em class="serif">narrative</em></h2>
+      <div class="route">Bushbuckridge <span class="dash"></span> Township <span class="dash"></span> Suburbs <span class="dash"></span> Gauteng</div>
+      <p class="lead">Khotso Mohlala was born and raised in Bushbuckridge, Mpumalanga, and that's where his barbering career started.</p>
+      <p>Growing up, he saw barbering treated as a job with no future, something you did for a daily income and not much more. Even the people closest to him doubted that a barber could build a stable living, let alone a business.</p>
+      <p>He decided to prove them wrong. Starting with what he had, he treated the craft as a profession and ran it like a business. His work took him from Bushbuckridge to Gauteng, first cutting in township communities, then growing into suburban markets.</p>
+      <blockquote class="pull">Where one person can change a perception, an established business can create a generation of opportunities.</blockquote>
+      <p>People back home watched him grow. Today, young barbers from his hometown are opening their own shops because they saw him do it first.</p>
+      <p>That's the real work behind Legacy Grooming Co. It's about more than cutting hair. It's about changing how people see the craft, creating opportunities, and leaving a legacy that shows young people what barbering can be.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <div>
+        <p class="eyebrow">The chair</p>
+        <h2>Services</h2>
+      </div>
+      <p>Choose your cut here. You'll pick your time on the next screen, and you'll get a confirmation and reminder before your appointment.</p>
+    </div>
+    <ul class="svc-list reveal" id="svc-list"></ul>
+    <p class="book-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Bookings are handled securely by Fresha.</p>
+  </div>
+</section>
+
+<section class="gallery" id="work">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <p class="eyebrow">From the chair</p>
+      <h2>The <em class="serif">work</em></h2>
+    </div>
+    <div class="grid reveal">
+      <figure><img src="assets/cut-platinum-profile.webp" alt="Platinum short cut, side profile" loading="lazy" width="1047" height="1400"><figcaption>Platinum crop</figcaption></figure>
+      <figure><img src="assets/cut-curl-taper.webp" alt="Curl top with low taper" loading="lazy" width="1050" height="1400"><figcaption>Curl taper</figcaption></figure>
+      <figure><img src="assets/cut-platinum-smile.webp" alt="Bleached short natural cut" loading="lazy" width="1050" height="1400"><figcaption>Blonde texture</figcaption></figure>
+      <!-- Hidden until a parent OKs it. To restore: uncomment, and set .grid back to repeat(4,1fr) / repeat(2,1fr) on mobile.
+      <figure><img src="assets/cut-kids-fade.webp" alt="Kids cut with fade and part" loading="lazy" width="1050" height="1400"><figcaption>Kids fade</figcaption></figure>
+      -->
+    </div>
+    <div class="ig-row" data-show="instagram" hidden>
+      <a class="btn ghost" data-href="instagram" target="_blank" rel="noopener">More on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section id="academy">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Barbershop · Academy · Lifestyle</p>
+      <h2>More than a <em class="serif">chair</em></h2>
+    </div>
+    <div class="pillar-grid reveal">
+      <div class="pillar">
+        <div class="num">I</div>
+        <h3>Barbershop</h3>
+        <p>Professional grooming, done with precision and taken seriously, for men, women and kids.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">II</div>
+        <h3>Academy</h3>
+        <p>Hands-on barbering education for people who want to make the craft a career and build a business from it.</p>
+        <a class="status" data-href="whatsapp-academy" target="_blank" rel="noopener">Register interest</a>
+      </div>
+      <div class="pillar">
+        <div class="num">III</div>
+        <h3>Lifestyle</h3>
+        <p>Grooming products and equipment, with a long-term aim of building African grooming brands.</p>
+        <span class="status">Coming</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="impact" id="impact">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <p class="eyebrow">Why we exist</p>
+      <h2>Building a <em class="serif">legacy</em></h2>
+    </div>
+    <div class="vm reveal">
+      <div>
+        <h3>VISION</h3>
+        <p>To become a leading African-founded grooming and barbering brand, recognised internationally for professional excellence, innovative products, quality education and its contribution to the industry.</p>
+      </div>
+      <div>
+        <h3>MISSION</h3>
+        <p>To lift the grooming industry by delivering professional services, developing skilled barbers and giving people access to quality grooming products and equipment.</p>
+      </div>
+    </div>
+    <ul class="aims reveal">
+      <li>Creating jobs for grooming professionals</li>
+      <li>Practical barbering education and skills development</li>
+      <li>Showing young people barbering is a real career and business</li>
+      <li>Supporting new barbers to build sustainable businesses</li>
+      <li>Developing African grooming brands and products</li>
+      <li>Raising professionalism and innovation across the industry</li>
+    </ul>
+    <p class="closing reveal"><span class="gold">It was never just about cutting hair.</span></p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="reveal">
+      <p class="eyebrow">Visit</p>
+      <h2>Find the <em class="serif">shop</em></h2>
+      <p id="address" class="pending">Address coming soon.</p>
+      <p data-show="maps" hidden style="margin-top:14px"><a data-href="maps" target="_blank" rel="noopener" style="color:var(--gold-hi)">Open in Google Maps →</a></p>
+      <dl id="hours"></dl>
+      <ul class="contact-list" id="contact"></ul>
+    </div>
+    <div class="card reveal">
+      <h3>Ready for the chair?</h3>
+      <p>Choose your service, pick a time that works, and you're booked. Reminders are sent automatically.</p>
+      <a class="btn" href="#services" data-book style="width:100%">Book now</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="assets/crest-sm.webp" alt="" width="60" height="68">
+  <p>© <span id="yr"></span> Legacy Grooming Co. · Precision. Confidence. Legacy.</p>
+</footer>
+
+<div class="bookbar" id="bookbar"><a class="btn" href="#services" data-book>Book a cut</a></div>
+
+<script src="site.config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
