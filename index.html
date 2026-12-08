@@ -79,7 +79,7 @@ section{padding:clamp(72px,11vw,140px) 0;position:relative}
 .story-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:start}
 .story-photo{position:sticky;top:100px}
 .story-photo figure{position:relative;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line)}
-.story-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.05)}
+.story-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.85) contrast(1.05)}
 .story-photo figcaption{margin-top:14px;font-size:13px;color:var(--muted)}
 .route{display:flex;align-items:center;gap:12px;margin:0 0 30px;font:600 11px/1.4 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);flex-wrap:wrap}
 .route span.dash{flex:0 0 36px;height:1px;background:var(--gold-lo)}
@@ -108,13 +108,13 @@ section{padding:clamp(72px,11vw,140px) 0;position:relative}
 
 /* gallery */
 .gallery{background:var(--ink-2);border-top:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
 .grid figure{position:relative;overflow:hidden;aspect-ratio:3/4;border:1px solid var(--line);background:var(--ink-3)}
 .grid figure:nth-child(even){transform:translateY(36px)}
 .grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .grid figure:hover img{transform:scale(1.04)}
 .grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.8));font:600 10px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-hi)}
-@media (max-width:860px){.grid{gap:8px}.grid figure:nth-child(even){transform:translateY(18px)}.grid figcaption{padding:28px 8px 10px;font-size:8px;letter-spacing:.16em}}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}.grid figure:nth-child(even){transform:translateY(24px)}}
 .ig-row{margin-top:80px;text-align:center}
 
 /* pillars */
@@ -203,9 +203,8 @@ footer img{width:60px;margin:0 auto 16px;opacity:.9}
 <section class="story" id="story">
   <div class="wrap story-grid">
     <div class="story-photo reveal">
-      <figure><img src="assets/cut-curl-taper.webp" alt="Curl top with a clean taper and line-up" loading="lazy" width="1050" height="1400"></figure>
-      <!-- TODO: swap for a portrait of Khotso at work once he sends one -->
-      <figcaption>From the chair at Legacy Grooming Co.</figcaption>
+      <figure><img src="assets/khotso-at-work.webp" alt="Khotso Mohlala hand-painting a leopard print colour design on a client's bleached cut" loading="lazy" width="960" height="1280"></figure>
+      <figcaption>Khotso at work: a hand-painted leopard print.</figcaption>
     </div>
     <div class="reveal">
       <p class="eyebrow">Our founder's story</p>
@@ -245,7 +244,8 @@ footer img{width:60px;margin:0 auto 16px;opacity:.9}
       <figure><img src="assets/cut-platinum-profile.webp" alt="Platinum short cut, side profile" loading="lazy" width="1047" height="1400"><figcaption>Platinum crop</figcaption></figure>
       <figure><img src="assets/cut-curl-taper.webp" alt="Curl top with low taper" loading="lazy" width="1050" height="1400"><figcaption>Curl taper</figcaption></figure>
       <figure><img src="assets/cut-platinum-smile.webp" alt="Bleached short natural cut" loading="lazy" width="1050" height="1400"><figcaption>Blonde texture</figcaption></figure>
-      <!-- Hidden until a parent OKs it. To restore: uncomment, and set .grid back to repeat(4,1fr) / repeat(2,1fr) on mobile.
+      <figure><img src="assets/cut-leopard-print.webp" alt="Bleached cut with a hand-painted leopard print and hearts, Khotso smiling behind the chair" loading="lazy" width="960" height="1280"><figcaption>Leopard print</figcaption></figure>
+      <!-- Kids fade: hidden until a parent OKs it. To show it, uncomment and swap out one of the four above (the grid holds 4).
       <figure><img src="assets/cut-kids-fade.webp" alt="Kids cut with fade and part" loading="lazy" width="1050" height="1400"><figcaption>Kids fade</figcaption></figure>
       -->
     </div>
