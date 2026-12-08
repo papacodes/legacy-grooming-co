@@ -88,6 +88,13 @@
     proof.hidden = false;
   }
 
+  // Adakin credit band: glow follows the pointer.
+  var band = $(".credit-band");
+  if (band) band.addEventListener("pointermove", function (e) {
+    var r = band.getBoundingClientRect();
+    band.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+  });
+
   $("#yr").textContent = new Date().getFullYear();
 
   // Nav background, mobile book bar, scroll reveals.
